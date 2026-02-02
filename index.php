@@ -15,10 +15,10 @@
         $result = $conn->query("SELECT * FROM posts ORDER BY created_at DESC");
         while ($row = $result->fetch_assoc()) {
             echo "<div class='event'>";
-            echo "<h2>" . $row['title'] . "</h2>";
-            echo "<img src='uploads/" . $row['image'] . "'>";
+            echo "<h2>" . $row['titre'] . "</h2>";
+            echo "<img src='images/" . $row['image'] . "'>";
             echo "<p>" . $row['description'] . "</p>";
-            echo "<a href='" . $row['source_link'] . "' target='_blank'>Voir la source</a>";
+            echo "<a href='" . $row['lien_source'] . "' target='_blank'>Voir la source</a>";
             echo "</div>";
         }
         ?>
